@@ -1,0 +1,11 @@
+# 本地私密配置
+.env
+.env.local
+
+# 日志与临时文件
+*.log
+.DS_Store
+Thumbs.db
+
+# 数据库本地数据目录
+data/
